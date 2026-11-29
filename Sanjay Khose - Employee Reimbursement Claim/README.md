@@ -1,26 +1,38 @@
 # Employee Claim Desk
 
-/skill:migrate-external-project Source: code archive. Migrate the attached project into Lovable.
+A web-based Employee Claim Desk designed to simplify and organize the employee claims management process through a centralized digital platform.
 
-This project was built with [Lovable](https://lovable.dev).
+🌐 *Live Application:* [Employee Claim Desk](https://www.employee-claim-desk.lovable.app/)
 
-**Live app**: https://employee-claim-desk.lovable.app
+---
 
-## Build with Lovable
+## 📌 Overview
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/f11f4130-8273-46aa-ab26-ed0e016bdd54).
+Employee Claim Desk is a digital platform designed to streamline employee claim-related activities. It aims to provide a centralized and user-friendly interface for submitting, managing, reviewing, and tracking employee claims.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## ✨ Key Objectives
 
-## Development
+- Simplify employee claim submission and management.
+- Centralize claim-related information.
+- Improve transparency in claim processing.
+- Reduce manual paperwork and administrative effort.
+- Provide a user-friendly digital experience.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 🚀 Features
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+Potential application capabilities include:
+
+- Employee Dashboard
+- Claim Submission and Management
+- Claim Status Tracking
+- Claim Review and Approval
+- Employee Information Management
+- Administrative Dashboard
+
+## 🔒 Security
+
+- Protect sensitive employee information.
+- Implement secure authentication and authorization.
+- Validate user inputs.
+- Restrict access to confidential claim records.
+- Store credentials securely using environment variables.
